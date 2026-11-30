@@ -33,18 +33,6 @@
  },
  "fixed": [
   {
-   "url": "https://www.secure.com/tag/zero-trust",
-   "first_seen": "2026-10-27",
-   "fixed_on": "2026-10-30",
-   "how": "No longer linked"
-  },
-  {
-   "url": "https://www.secure.com/news/github-vs-code-extension-breach",
-   "first_seen": "2026-10-29",
-   "fixed_on": "2026-10-30",
-   "how": "No longer linked"
-  },
-  {
    "url": "https://www.secure.com/asset-discovery/industrial-control-system",
    "first_seen": "2026-11-09",
    "fixed_on": "2026-11-10",

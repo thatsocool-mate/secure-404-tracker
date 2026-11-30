@@ -1,16 +1,14 @@
 url,path,status,state,first_seen,last_seen,days_open,source_count,in_sitemap,sources,fixed_on,how_fixed
-https://www.secure.com/tag/account-takeover,/tag/account-takeover,404,Open,2026-11-27,2026-11-29,2,1,No,/blog/soc/black-friday-credential-stuffing » Account Takeover,,
-https://www.secure.com/tag/black-friday,/tag/black-friday,404,Open,2026-11-27,2026-11-29,2,1,No,/blog/soc/black-friday-credential-stuffing » Black Friday,,
-https://www.secure.com/tag/bot-attacks,/tag/bot-attacks,404,Open,2026-11-27,2026-11-29,2,1,No,/blog/soc/black-friday-credential-stuffing » Bot Attacks,,
-https://www.secure.com/tag/credential-stuffing,/tag/credential-stuffing,404,Open,2026-11-27,2026-11-29,2,1,No,/blog/soc/black-friday-credential-stuffing » Credential Stuffing,,
-https://www.secure.com/tag/soc,/tag/soc,404,Open,2026-11-02,2026-11-29,27,3,No,/blog/soc/black-friday-credential-stuffing » SOC | /blog/soc/soar-vs-ai-agents » SOC | /blog/soc/managed-security-model-broken » SOC,,
-https://www.secure.com/tag/appsec-teammate,/tag/appsec-teammate,404,Open,2026-11-07,2026-11-29,22,2,No,/blog/appsec/data-poisoning » AppSec Teammate | /blog/appsec/ai-code-security » AppSec Teammate,,
-https://www.secure.com/tag/compliance-teammate,/tag/compliance-teammate,404,Open,2026-11-18,2026-11-29,11,1,No,/blog/compliance/ai-compliance-audit-ready » Compliance Teammate,,
-https://www.secure.com/blog/soc/context-driven-vulnerability-management-a-strategic-shift-from-static-scoring-to-decision-centric-risk-mitigation,/blog/soc/context-driven-vulnerability-management-a-strategic-shift-from-static-scoring-to-decision-centric-risk-mitigation,404,Open,2026-11-26,2026-11-29,3,1,No,/news/openssl-quic-vulnerability » Low-rated bug,,
-https://www.secure.com/news/infostealers-hijack-ai-login-sessions,/news/infostealers-hijack-ai-login-sessions,404,Open,2026-11-14,2026-11-29,15,1,No,/news/gootloader-takedown » Stolen credentials,,
-https://www.secure.com/%22https://www.secure.com/asset-discovery/agentless/%22,/%22https://www.secure.com/asset-discovery/agentless/%22,404,Open,2026-11-25,2026-11-29,4,1,No,/brands-faq » agentless,,
-https://www.secure.com/tag/zero-trust,/tag/zero-trust,,Fixed,2026-10-27,2026-10-30,3,0,,,2026-10-30,No longer linked
-https://www.secure.com/news/github-vs-code-extension-breach,/news/github-vs-code-extension-breach,,Fixed,2026-10-29,2026-10-30,1,0,,,2026-10-30,No longer linked
+https://www.secure.com/tag/account-takeover,/tag/account-takeover,404,Open,2026-11-27,2026-11-30,3,1,No,/blog/soc/black-friday-credential-stuffing » Account Takeover,,
+https://www.secure.com/tag/black-friday,/tag/black-friday,404,Open,2026-11-27,2026-11-30,3,1,No,/blog/soc/black-friday-credential-stuffing » Black Friday,,
+https://www.secure.com/tag/bot-attacks,/tag/bot-attacks,404,Open,2026-11-27,2026-11-30,3,1,No,/blog/soc/black-friday-credential-stuffing » Bot Attacks,,
+https://www.secure.com/tag/credential-stuffing,/tag/credential-stuffing,404,Open,2026-11-27,2026-11-30,3,1,No,/blog/soc/black-friday-credential-stuffing » Credential Stuffing,,
+https://www.secure.com/tag/soc,/tag/soc,404,Open,2026-11-02,2026-11-30,28,3,No,/blog/soc/black-friday-credential-stuffing » SOC | /blog/soc/soar-vs-ai-agents » SOC | /blog/soc/managed-security-model-broken » SOC,,
+https://www.secure.com/tag/appsec-teammate,/tag/appsec-teammate,404,Open,2026-11-07,2026-11-30,23,2,No,/blog/appsec/data-poisoning » AppSec Teammate | /blog/appsec/ai-code-security » AppSec Teammate,,
+https://www.secure.com/tag/compliance-teammate,/tag/compliance-teammate,404,Open,2026-11-18,2026-11-30,12,1,No,/blog/compliance/ai-compliance-audit-ready » Compliance Teammate,,
+https://www.secure.com/blog/soc/context-driven-vulnerability-management-a-strategic-shift-from-static-scoring-to-decision-centric-risk-mitigation,/blog/soc/context-driven-vulnerability-management-a-strategic-shift-from-static-scoring-to-decision-centric-risk-mitigation,404,Open,2026-11-26,2026-11-30,4,1,No,/news/openssl-quic-vulnerability » Low-rated bug,,
+https://www.secure.com/news/infostealers-hijack-ai-login-sessions,/news/infostealers-hijack-ai-login-sessions,404,Open,2026-11-14,2026-11-30,16,1,No,/news/gootloader-takedown » Stolen credentials,,
+https://www.secure.com/%22https://www.secure.com/asset-discovery/agentless/%22,/%22https://www.secure.com/asset-discovery/agentless/%22,404,Open,2026-11-25,2026-11-30,5,1,No,/brands-faq » agentless,,
 https://www.secure.com/asset-discovery/industrial-control-system,/asset-discovery/industrial-control-system,,Fixed,2026-11-09,2026-11-10,1,0,,,2026-11-10,Now returns 200
 https://www.secure.com/asset-discovery/automation,/asset-discovery/automation,,Fixed,2026-11-15,2026-11-16,1,0,,,2026-11-16,Now returns 200
 https://www.secure.com/%22https://www.secure.com/asset-discovery/agentless/%22,/%22https://www.secure.com/asset-discovery/agentless/%22,,Fixed,2026-10-29,2026-11-24,26,0,,,2026-11-24,No longer linked
