@@ -1,19 +1,37 @@
 {
  "open": {
-  "https://www.secure.com/tag/account-takeover": {
-   "first_seen": "2026-11-27"
+  "https://www.secure.com/asset-discovery/information-technology": {
+   "first_seen": "2026-12-01"
   },
-  "https://www.secure.com/tag/black-friday": {
+  "https://www.secure.com/attack-surface/intelligence": {
+   "first_seen": "2026-12-01"
+  },
+  "https://www.secure.com/tag/managed-security-services": {
+   "first_seen": "2026-12-01"
+  },
+  "https://www.secure.com/tag/soc": {
+   "first_seen": "2026-11-02"
+  },
+  "https://www.secure.com/tag/mssp": {
+   "first_seen": "2026-12-01"
+  },
+  "https://www.secure.com/tag/incident-response": {
+   "first_seen": "2026-12-01"
+  },
+  "https://www.secure.com/tag/mdr": {
+   "first_seen": "2026-12-01"
+  },
+  "https://www.secure.com/tag/account-takeover": {
    "first_seen": "2026-11-27"
   },
   "https://www.secure.com/tag/bot-attacks": {
    "first_seen": "2026-11-27"
   },
-  "https://www.secure.com/tag/credential-stuffing": {
+  "https://www.secure.com/tag/black-friday": {
    "first_seen": "2026-11-27"
   },
-  "https://www.secure.com/tag/soc": {
-   "first_seen": "2026-11-02"
+  "https://www.secure.com/tag/credential-stuffing": {
+   "first_seen": "2026-11-27"
   },
   "https://www.secure.com/tag/appsec-teammate": {
    "first_seen": "2026-11-07"
