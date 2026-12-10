@@ -1,10 +1,10 @@
 {
- "date": "2026-12-09",
- "run_at": "2026-12-09T05:40:27.085Z",
+ "date": "2026-12-10",
+ "run_at": "2026-12-10T09:31:17.958Z",
  "status": "ok",
  "note": "",
- "pages_crawled": 1818,
- "links_checked": 1808,
+ "pages_crawled": 1883,
+ "links_checked": 1873,
  "broken": 26,
  "new": 0,
  "fixed": 0

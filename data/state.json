@@ -1,5 +1,8 @@
 {
  "open": {
+  "https://www.secure.com/tag/appsec-teammate": {
+   "first_seen": "2026-11-07"
+  },
   "https://www.secure.com/tag/account-takeover": {
    "first_seen": "2026-11-27"
   },
@@ -14,9 +17,6 @@
   },
   "https://www.secure.com/tag/soc": {
    "first_seen": "2026-11-02"
-  },
-  "https://www.secure.com/tag/appsec-teammate": {
-   "first_seen": "2026-11-07"
   },
   "https://www.secure.com/tag/ai-cyberattacks": {
    "first_seen": "2026-12-08"
@@ -72,11 +72,11 @@
   "https://www.secure.com/blog/soc/context-driven-vulnerability-management-a-strategic-shift-from-static-scoring-to-decision-centric-risk-mitigation": {
    "first_seen": "2026-11-26"
   },
-  "https://www.secure.com/news/infostealers-hijack-ai-login-sessions": {
-   "first_seen": "2026-11-14"
-  },
   "https://www.secure.com/%22https://www.secure.com/asset-discovery/agentless/%22": {
    "first_seen": "2026-12-06"
+  },
+  "https://www.secure.com/news/infostealers-hijack-ai-login-sessions": {
+   "first_seen": "2026-11-14"
   }
  },
  "fixed": [
