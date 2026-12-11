@@ -1,7 +1,19 @@
 {
  "open": {
-  "https://www.secure.com/tag/appsec-teammate": {
-   "first_seen": "2026-11-07"
+  "https://www.secure.com/tag/ai-cyberattacks": {
+   "first_seen": "2026-12-08"
+  },
+  "https://www.secure.com/tag/exposure-management": {
+   "first_seen": "2026-12-04"
+  },
+  "https://www.secure.com/tag/penetration-testing": {
+   "first_seen": "2026-12-11"
+  },
+  "https://www.secure.com/tag/security-automation": {
+   "first_seen": "2026-12-08"
+  },
+  "https://www.secure.com/tag/vulnerability-management": {
+   "first_seen": "2026-12-04"
   },
   "https://www.secure.com/tag/account-takeover": {
    "first_seen": "2026-11-27"
@@ -18,8 +30,8 @@
   "https://www.secure.com/tag/soc": {
    "first_seen": "2026-11-02"
   },
-  "https://www.secure.com/tag/ai-cyberattacks": {
-   "first_seen": "2026-12-08"
+  "https://www.secure.com/tag/appsec-teammate": {
+   "first_seen": "2026-11-07"
   },
   "https://www.secure.com/tag/countershift": {
    "first_seen": "2026-12-08"
@@ -29,9 +41,6 @@
   },
   "https://www.secure.com/tag/incident-response": {
    "first_seen": "2026-12-01"
-  },
-  "https://www.secure.com/tag/security-automation": {
-   "first_seen": "2026-12-08"
   },
   "https://www.secure.com/tag/cnsa-2-0": {
    "first_seen": "2026-12-04"
@@ -45,26 +54,20 @@
   "https://www.secure.com/tag/post-quantum-cryptography": {
    "first_seen": "2026-12-04"
   },
-  "https://www.secure.com/tag/managed-security-services": {
-   "first_seen": "2026-12-01"
+  "https://www.secure.com/tag/cisa": {
+   "first_seen": "2026-12-04"
   },
-  "https://www.secure.com/tag/mdr": {
+  "https://www.secure.com/tag/vulnerability-remediation": {
+   "first_seen": "2026-12-04"
+  },
+  "https://www.secure.com/tag/managed-security-services": {
    "first_seen": "2026-12-01"
   },
   "https://www.secure.com/tag/mssp": {
    "first_seen": "2026-12-01"
   },
-  "https://www.secure.com/tag/cisa": {
-   "first_seen": "2026-12-04"
-  },
-  "https://www.secure.com/tag/exposure-management": {
-   "first_seen": "2026-12-04"
-  },
-  "https://www.secure.com/tag/vulnerability-management": {
-   "first_seen": "2026-12-04"
-  },
-  "https://www.secure.com/tag/vulnerability-remediation": {
-   "first_seen": "2026-12-04"
+  "https://www.secure.com/tag/mdr": {
+   "first_seen": "2026-12-01"
   },
   "https://www.secure.com/tag/compliance-teammate": {
    "first_seen": "2026-11-18"
@@ -72,20 +75,14 @@
   "https://www.secure.com/blog/soc/context-driven-vulnerability-management-a-strategic-shift-from-static-scoring-to-decision-centric-risk-mitigation": {
    "first_seen": "2026-11-26"
   },
-  "https://www.secure.com/%22https://www.secure.com/asset-discovery/agentless/%22": {
-   "first_seen": "2026-12-06"
-  },
   "https://www.secure.com/news/infostealers-hijack-ai-login-sessions": {
    "first_seen": "2026-11-14"
+  },
+  "https://www.secure.com/%22https://www.secure.com/asset-discovery/agentless/%22": {
+   "first_seen": "2026-12-06"
   }
  },
  "fixed": [
-  {
-   "url": "https://www.secure.com/asset-discovery/industrial-control-system",
-   "first_seen": "2026-11-09",
-   "fixed_on": "2026-11-10",
-   "how": "Now returns 200"
-  },
   {
    "url": "https://www.secure.com/asset-discovery/automation",
    "first_seen": "2026-11-15",
