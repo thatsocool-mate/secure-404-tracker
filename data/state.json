@@ -1,25 +1,34 @@
 {
  "open": {
+  "https://www.secure.com/brands-faq": {
+   "first_seen": "2026-12-12"
+  },
   "https://www.secure.com/tag/ai-cyberattacks": {
    "first_seen": "2026-12-08"
-  },
-  "https://www.secure.com/tag/exposure-management": {
-   "first_seen": "2026-12-04"
   },
   "https://www.secure.com/tag/penetration-testing": {
    "first_seen": "2026-12-11"
   },
-  "https://www.secure.com/tag/security-automation": {
-   "first_seen": "2026-12-08"
+  "https://www.secure.com/tag/exposure-management": {
+   "first_seen": "2026-12-04"
   },
   "https://www.secure.com/tag/vulnerability-management": {
    "first_seen": "2026-12-04"
   },
+  "https://www.secure.com/tag/security-automation": {
+   "first_seen": "2026-12-08"
+  },
   "https://www.secure.com/tag/account-takeover": {
    "first_seen": "2026-11-27"
   },
+  "https://www.secure.com/tag/soc": {
+   "first_seen": "2026-11-02"
+  },
   "https://www.secure.com/tag/black-friday": {
    "first_seen": "2026-11-27"
+  },
+  "https://www.secure.com/tag/appsec-teammate": {
+   "first_seen": "2026-11-07"
   },
   "https://www.secure.com/tag/bot-attacks": {
    "first_seen": "2026-11-27"
@@ -27,20 +36,11 @@
   "https://www.secure.com/tag/credential-stuffing": {
    "first_seen": "2026-11-27"
   },
-  "https://www.secure.com/tag/soc": {
-   "first_seen": "2026-11-02"
-  },
-  "https://www.secure.com/tag/appsec-teammate": {
-   "first_seen": "2026-11-07"
-  },
-  "https://www.secure.com/tag/countershift": {
-   "first_seen": "2026-12-08"
-  },
   "https://www.secure.com/tag/fbi": {
    "first_seen": "2026-12-08"
   },
-  "https://www.secure.com/tag/incident-response": {
-   "first_seen": "2026-12-01"
+  "https://www.secure.com/tag/countershift": {
+   "first_seen": "2026-12-08"
   },
   "https://www.secure.com/tag/cnsa-2-0": {
    "first_seen": "2026-12-04"
@@ -50,6 +50,9 @@
   },
   "https://www.secure.com/tag/nsa": {
    "first_seen": "2026-12-04"
+  },
+  "https://www.secure.com/tag/incident-response": {
+   "first_seen": "2026-12-01"
   },
   "https://www.secure.com/tag/post-quantum-cryptography": {
    "first_seen": "2026-12-04"
@@ -77,9 +80,6 @@
   },
   "https://www.secure.com/news/infostealers-hijack-ai-login-sessions": {
    "first_seen": "2026-11-14"
-  },
-  "https://www.secure.com/%22https://www.secure.com/asset-discovery/agentless/%22": {
-   "first_seen": "2026-12-06"
   }
  },
  "fixed": [
@@ -148,6 +148,12 @@
    "first_seen": "2026-12-07",
    "fixed_on": "2026-12-08",
    "how": "Now returns 200"
+  },
+  {
+   "url": "https://www.secure.com/%22https://www.secure.com/asset-discovery/agentless/%22",
+   "first_seen": "2026-12-06",
+   "fixed_on": "2026-12-12",
+   "how": "No longer linked"
   }
  ]
 }
