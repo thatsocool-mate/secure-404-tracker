@@ -1,5 +1,11 @@
 {
  "open": {
+  "https://www.secure.com/tag/appsec-teammate": {
+   "first_seen": "2026-11-07"
+  },
+  "https://www.secure.com/tag/soc": {
+   "first_seen": "2026-11-02"
+  },
   "https://www.secure.com/tag/ai-cyberattacks": {
    "first_seen": "2026-12-08"
   },
@@ -15,9 +21,6 @@
   "https://www.secure.com/tag/vulnerability-management": {
    "first_seen": "2026-12-04"
   },
-  "https://www.secure.com/tag/appsec-teammate": {
-   "first_seen": "2026-11-07"
-  },
   "https://www.secure.com/tag/account-takeover": {
    "first_seen": "2026-11-27"
   },
@@ -29,9 +32,6 @@
   },
   "https://www.secure.com/tag/credential-stuffing": {
    "first_seen": "2026-11-27"
-  },
-  "https://www.secure.com/tag/soc": {
-   "first_seen": "2026-11-02"
   },
   "https://www.secure.com/tag/countershift": {
    "first_seen": "2026-12-08"
