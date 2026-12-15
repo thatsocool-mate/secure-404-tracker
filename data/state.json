@@ -1,84 +1,5 @@
 {
- "open": {
-  "https://www.secure.com/tag/appsec-teammate": {
-   "first_seen": "2026-11-07"
-  },
-  "https://www.secure.com/tag/soc": {
-   "first_seen": "2026-11-02"
-  },
-  "https://www.secure.com/tag/ai-cyberattacks": {
-   "first_seen": "2026-12-08"
-  },
-  "https://www.secure.com/tag/exposure-management": {
-   "first_seen": "2026-12-04"
-  },
-  "https://www.secure.com/tag/penetration-testing": {
-   "first_seen": "2026-12-11"
-  },
-  "https://www.secure.com/tag/security-automation": {
-   "first_seen": "2026-12-08"
-  },
-  "https://www.secure.com/tag/vulnerability-management": {
-   "first_seen": "2026-12-04"
-  },
-  "https://www.secure.com/tag/account-takeover": {
-   "first_seen": "2026-11-27"
-  },
-  "https://www.secure.com/tag/black-friday": {
-   "first_seen": "2026-11-27"
-  },
-  "https://www.secure.com/tag/bot-attacks": {
-   "first_seen": "2026-11-27"
-  },
-  "https://www.secure.com/tag/credential-stuffing": {
-   "first_seen": "2026-11-27"
-  },
-  "https://www.secure.com/tag/countershift": {
-   "first_seen": "2026-12-08"
-  },
-  "https://www.secure.com/tag/fbi": {
-   "first_seen": "2026-12-08"
-  },
-  "https://www.secure.com/tag/incident-response": {
-   "first_seen": "2026-12-01"
-  },
-  "https://www.secure.com/tag/cnsa-2-0": {
-   "first_seen": "2026-12-04"
-  },
-  "https://www.secure.com/tag/encryption": {
-   "first_seen": "2026-12-04"
-  },
-  "https://www.secure.com/tag/nsa": {
-   "first_seen": "2026-12-04"
-  },
-  "https://www.secure.com/tag/post-quantum-cryptography": {
-   "first_seen": "2026-12-04"
-  },
-  "https://www.secure.com/tag/cisa": {
-   "first_seen": "2026-12-04"
-  },
-  "https://www.secure.com/tag/vulnerability-remediation": {
-   "first_seen": "2026-12-04"
-  },
-  "https://www.secure.com/tag/managed-security-services": {
-   "first_seen": "2026-12-01"
-  },
-  "https://www.secure.com/tag/mssp": {
-   "first_seen": "2026-12-01"
-  },
-  "https://www.secure.com/tag/mdr": {
-   "first_seen": "2026-12-01"
-  },
-  "https://www.secure.com/tag/compliance-teammate": {
-   "first_seen": "2026-11-18"
-  },
-  "https://www.secure.com/blog/soc/context-driven-vulnerability-management-a-strategic-shift-from-static-scoring-to-decision-centric-risk-mitigation": {
-   "first_seen": "2026-11-26"
-  },
-  "https://www.secure.com/news/infostealers-hijack-ai-login-sessions": {
-   "first_seen": "2026-11-14"
-  }
- },
+ "open": {},
  "fixed": [
   {
    "url": "https://www.secure.com/asset-discovery/automation",
@@ -156,6 +77,162 @@
    "url": "https://www.secure.com/brands-faq",
    "first_seen": "2026-12-12",
    "fixed_on": "2026-12-13",
+   "how": "No longer linked"
+  },
+  {
+   "url": "https://www.secure.com/tag/appsec-teammate",
+   "first_seen": "2026-11-07",
+   "fixed_on": "2026-12-15",
+   "how": "No longer linked"
+  },
+  {
+   "url": "https://www.secure.com/tag/soc",
+   "first_seen": "2026-11-02",
+   "fixed_on": "2026-12-15",
+   "how": "No longer linked"
+  },
+  {
+   "url": "https://www.secure.com/tag/ai-cyberattacks",
+   "first_seen": "2026-12-08",
+   "fixed_on": "2026-12-15",
+   "how": "No longer linked"
+  },
+  {
+   "url": "https://www.secure.com/tag/exposure-management",
+   "first_seen": "2026-12-04",
+   "fixed_on": "2026-12-15",
+   "how": "No longer linked"
+  },
+  {
+   "url": "https://www.secure.com/tag/penetration-testing",
+   "first_seen": "2026-12-11",
+   "fixed_on": "2026-12-15",
+   "how": "No longer linked"
+  },
+  {
+   "url": "https://www.secure.com/tag/security-automation",
+   "first_seen": "2026-12-08",
+   "fixed_on": "2026-12-15",
+   "how": "No longer linked"
+  },
+  {
+   "url": "https://www.secure.com/tag/vulnerability-management",
+   "first_seen": "2026-12-04",
+   "fixed_on": "2026-12-15",
+   "how": "No longer linked"
+  },
+  {
+   "url": "https://www.secure.com/tag/account-takeover",
+   "first_seen": "2026-11-27",
+   "fixed_on": "2026-12-15",
+   "how": "No longer linked"
+  },
+  {
+   "url": "https://www.secure.com/tag/black-friday",
+   "first_seen": "2026-11-27",
+   "fixed_on": "2026-12-15",
+   "how": "No longer linked"
+  },
+  {
+   "url": "https://www.secure.com/tag/bot-attacks",
+   "first_seen": "2026-11-27",
+   "fixed_on": "2026-12-15",
+   "how": "No longer linked"
+  },
+  {
+   "url": "https://www.secure.com/tag/credential-stuffing",
+   "first_seen": "2026-11-27",
+   "fixed_on": "2026-12-15",
+   "how": "No longer linked"
+  },
+  {
+   "url": "https://www.secure.com/tag/countershift",
+   "first_seen": "2026-12-08",
+   "fixed_on": "2026-12-15",
+   "how": "No longer linked"
+  },
+  {
+   "url": "https://www.secure.com/tag/fbi",
+   "first_seen": "2026-12-08",
+   "fixed_on": "2026-12-15",
+   "how": "No longer linked"
+  },
+  {
+   "url": "https://www.secure.com/tag/incident-response",
+   "first_seen": "2026-12-01",
+   "fixed_on": "2026-12-15",
+   "how": "No longer linked"
+  },
+  {
+   "url": "https://www.secure.com/tag/cnsa-2-0",
+   "first_seen": "2026-12-04",
+   "fixed_on": "2026-12-15",
+   "how": "No longer linked"
+  },
+  {
+   "url": "https://www.secure.com/tag/encryption",
+   "first_seen": "2026-12-04",
+   "fixed_on": "2026-12-15",
+   "how": "No longer linked"
+  },
+  {
+   "url": "https://www.secure.com/tag/nsa",
+   "first_seen": "2026-12-04",
+   "fixed_on": "2026-12-15",
+   "how": "No longer linked"
+  },
+  {
+   "url": "https://www.secure.com/tag/post-quantum-cryptography",
+   "first_seen": "2026-12-04",
+   "fixed_on": "2026-12-15",
+   "how": "No longer linked"
+  },
+  {
+   "url": "https://www.secure.com/tag/cisa",
+   "first_seen": "2026-12-04",
+   "fixed_on": "2026-12-15",
+   "how": "No longer linked"
+  },
+  {
+   "url": "https://www.secure.com/tag/vulnerability-remediation",
+   "first_seen": "2026-12-04",
+   "fixed_on": "2026-12-15",
+   "how": "No longer linked"
+  },
+  {
+   "url": "https://www.secure.com/tag/managed-security-services",
+   "first_seen": "2026-12-01",
+   "fixed_on": "2026-12-15",
+   "how": "No longer linked"
+  },
+  {
+   "url": "https://www.secure.com/tag/mssp",
+   "first_seen": "2026-12-01",
+   "fixed_on": "2026-12-15",
+   "how": "No longer linked"
+  },
+  {
+   "url": "https://www.secure.com/tag/mdr",
+   "first_seen": "2026-12-01",
+   "fixed_on": "2026-12-15",
+   "how": "No longer linked"
+  },
+  {
+   "url": "https://www.secure.com/tag/compliance-teammate",
+   "first_seen": "2026-11-18",
+   "fixed_on": "2026-12-15",
+   "how": "No longer linked"
+  },
+  {
+   "url": "https://www.secure.com/blog/soc/context-driven-vulnerability-management-a-strategic-shift-from-static-scoring-to-decision-centric-risk-mitigation",
+   "first_seen": "2026-11-26",
+   "fixed_on": "2026-12-15",
+   "how": "No longer linked"
+  },
+  {
+   "url": "https://www.secure.com/news/infostealers-hijack-ai-login-sessions",
+   "first_seen": "2026-11-14",
+   "fixed_on": "2026-12-15",
    "how": "No longer linked"
   }
  ]
