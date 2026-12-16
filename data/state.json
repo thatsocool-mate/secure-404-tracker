@@ -1,5 +1,42 @@
 {
- "open": {},
+ "open": {
+  "https://www.secure.com/attack-surface/cloud": {
+   "first_seen": "2026-12-16"
+  },
+  "https://www.secure.com/attack-surface/saas": {
+   "first_seen": "2026-12-16"
+  },
+  "https://www.secure.com/attack-surface/visibility": {
+   "first_seen": "2026-12-16"
+  },
+  "https://www.secure.com/attack-surface/reduction": {
+   "first_seen": "2026-12-16"
+  },
+  "https://www.secure.com/attack-surface/analysis": {
+   "first_seen": "2026-12-16"
+  },
+  "https://www.secure.com/attack-surface/discovery": {
+   "first_seen": "2026-12-16"
+  },
+  "https://www.secure.com/attack-surface/cyber": {
+   "first_seen": "2026-12-16"
+  },
+  "https://www.secure.com/attack-surface/management": {
+   "first_seen": "2026-12-16"
+  },
+  "https://www.secure.com/attack-surface/casm": {
+   "first_seen": "2026-12-16"
+  },
+  "https://www.secure.com/attack-surface/easm": {
+   "first_seen": "2026-12-16"
+  },
+  "https://www.secure.com/attack-surface/network": {
+   "first_seen": "2026-12-16"
+  },
+  "https://www.secure.com/attack-surface/assessment": {
+   "first_seen": "2026-12-16"
+  }
+ },
  "fixed": [
   {
    "url": "https://www.secure.com/asset-discovery/automation",
