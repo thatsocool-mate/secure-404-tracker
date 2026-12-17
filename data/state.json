@@ -1,49 +1,6 @@
 {
- "open": {
-  "https://www.secure.com/attack-surface/cloud": {
-   "first_seen": "2026-12-16"
-  },
-  "https://www.secure.com/attack-surface/saas": {
-   "first_seen": "2026-12-16"
-  },
-  "https://www.secure.com/attack-surface/visibility": {
-   "first_seen": "2026-12-16"
-  },
-  "https://www.secure.com/attack-surface/reduction": {
-   "first_seen": "2026-12-16"
-  },
-  "https://www.secure.com/attack-surface/analysis": {
-   "first_seen": "2026-12-16"
-  },
-  "https://www.secure.com/attack-surface/discovery": {
-   "first_seen": "2026-12-16"
-  },
-  "https://www.secure.com/attack-surface/cyber": {
-   "first_seen": "2026-12-16"
-  },
-  "https://www.secure.com/attack-surface/management": {
-   "first_seen": "2026-12-16"
-  },
-  "https://www.secure.com/attack-surface/casm": {
-   "first_seen": "2026-12-16"
-  },
-  "https://www.secure.com/attack-surface/easm": {
-   "first_seen": "2026-12-16"
-  },
-  "https://www.secure.com/attack-surface/network": {
-   "first_seen": "2026-12-16"
-  },
-  "https://www.secure.com/attack-surface/assessment": {
-   "first_seen": "2026-12-16"
-  }
- },
+ "open": {},
  "fixed": [
-  {
-   "url": "https://www.secure.com/asset-discovery/automation",
-   "first_seen": "2026-11-15",
-   "fixed_on": "2026-11-16",
-   "how": "Now returns 200"
-  },
   {
    "url": "https://www.secure.com/%22https://www.secure.com/asset-discovery/agentless/%22",
    "first_seen": "2026-10-29",
@@ -271,6 +228,78 @@
    "first_seen": "2026-11-14",
    "fixed_on": "2026-12-15",
    "how": "No longer linked"
+  },
+  {
+   "url": "https://www.secure.com/attack-surface/cloud",
+   "first_seen": "2026-12-16",
+   "fixed_on": "2026-12-17",
+   "how": "Now returns 200"
+  },
+  {
+   "url": "https://www.secure.com/attack-surface/saas",
+   "first_seen": "2026-12-16",
+   "fixed_on": "2026-12-17",
+   "how": "Now returns 200"
+  },
+  {
+   "url": "https://www.secure.com/attack-surface/visibility",
+   "first_seen": "2026-12-16",
+   "fixed_on": "2026-12-17",
+   "how": "Now returns 200"
+  },
+  {
+   "url": "https://www.secure.com/attack-surface/reduction",
+   "first_seen": "2026-12-16",
+   "fixed_on": "2026-12-17",
+   "how": "Now returns 200"
+  },
+  {
+   "url": "https://www.secure.com/attack-surface/analysis",
+   "first_seen": "2026-12-16",
+   "fixed_on": "2026-12-17",
+   "how": "Now returns 200"
+  },
+  {
+   "url": "https://www.secure.com/attack-surface/discovery",
+   "first_seen": "2026-12-16",
+   "fixed_on": "2026-12-17",
+   "how": "Now returns 200"
+  },
+  {
+   "url": "https://www.secure.com/attack-surface/cyber",
+   "first_seen": "2026-12-16",
+   "fixed_on": "2026-12-17",
+   "how": "Now returns 200"
+  },
+  {
+   "url": "https://www.secure.com/attack-surface/management",
+   "first_seen": "2026-12-16",
+   "fixed_on": "2026-12-17",
+   "how": "Now returns 200"
+  },
+  {
+   "url": "https://www.secure.com/attack-surface/casm",
+   "first_seen": "2026-12-16",
+   "fixed_on": "2026-12-17",
+   "how": "Now returns 200"
+  },
+  {
+   "url": "https://www.secure.com/attack-surface/easm",
+   "first_seen": "2026-12-16",
+   "fixed_on": "2026-12-17",
+   "how": "Now returns 200"
+  },
+  {
+   "url": "https://www.secure.com/attack-surface/network",
+   "first_seen": "2026-12-16",
+   "fixed_on": "2026-12-17",
+   "how": "Now returns 200"
+  },
+  {
+   "url": "https://www.secure.com/attack-surface/assessment",
+   "first_seen": "2026-12-16",
+   "fixed_on": "2026-12-17",
+   "how": "Now returns 200"
   }
  ]
 }
